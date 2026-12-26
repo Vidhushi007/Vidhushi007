@@ -3,6 +3,7 @@
 🌐Exploring the Digital World, bit by bit 
 
 🎓BIT Undergraduate | Sri Lanka 
+
 I'm currently building my foundation in Information Technology while exploring networks, systems & digital infrastructure.
 My interest lies at the intersection of:
   🌐 Networking & Infrastructure 
@@ -17,12 +18,16 @@ My interest lies at the intersection of:
    • Linux Administration 
    • Programming Fundamentals 
    • Cybersecurity Fundamentals - TryHackMe
+   
  🎯 My GOALS
    • Build practical technical projects 
    • Develop strong networking foundations 
    • Explore cybersecurity and cloud technologies 
    • Contribute to open-source projects
    • Grow into a skilled IT professional
+
+ 🏆Learning Milestones
+   • ✅ Completed my first TryHackMe room!
    
 📂 Constantly learning | Debugging | Exploring & Having fun along the Journey | Creating My own Story 🎥 
 
