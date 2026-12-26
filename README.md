@@ -1,16 +1,29 @@
-## Hi there 👋
+ Hi there 👋  I'm VIDHUSHI
+(❁´◡`❁)
+🌐Exploring the Digital World, bit by bit 
 
-<!--
-**Vidhushi007/Vidhushi007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓BIT Undergraduate | Sri Lanka 
+I'm currently building my foundation in Information Technology while exploring networks, systems & digital infrastructure.
+My interest lies at the intersection of:
+  🌐 Networking & Infrastructure 
+  🔐 Cybersecurity
+  ☁️ Cloud Computing
+  🐧 Linux & System Administration 
+  💻 AI Technology & Automation 
+  
+🚀 Currently Learning
+   • Cisco Networking & CCNA 
+   • GIT and GITHUB 
+   • Linux Administration 
+   • Programming Fundamentals 
+   • Cybersecurity Fundamentals - TryHackMe
+ 🎯 My GOALS
+   • Build practical technical projects 
+   • Develop strong networking foundations 
+   • Explore cybersecurity and cloud technologies 
+   • Contribute to open-source projects
+   • Grow into a skilled IT professional
+   
+📂 Constantly learning | Debugging | Exploring & Having fun along the Journey | Creating My own Story 🎥 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
