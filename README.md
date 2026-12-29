@@ -2,7 +2,7 @@
 (❁´◡`❁)
 🌐Exploring the Digital World, bit by bit 
 
-##🎓BIT Undergraduate | Sri Lanka 
+## 🎓BIT Undergraduate | Sri Lanka 
 
 I'm currently building my foundation in Information Technology while exploring networks, systems & digital infrastructure.
 My interest lies at the intersection of:
@@ -26,14 +26,17 @@ My interest lies at the intersection of:
    • Contribute to open-source projects
    • Grow into a skilled IT professional
 
- ##🏆Learning Milestones
+ ## 🏆Learning Milestones
    • ✅ Completed my first TryHackMe room!
 
 
-* **📂 Constantly learning | Debugging | Exploring & Having fun along the Journey | Creating My own Story 🎥**
+---
+##
+**📂 Constantly learning | Debugging | Exploring & Having fun along the Journey | Creating My own Story 🎥**
 
 
- ## 🤝 Connect With Me
+
+ 🤝 Connect With Me
 * **LinkedIn:** [www.linkedin.com/in/vidhushi-jayasuriya-4ba203441]
 * **Blog / Portfolio:** [Your Website URL]
 
