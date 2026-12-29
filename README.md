@@ -29,6 +29,10 @@ My interest lies at the intersection of:
  ##🏆Learning Milestones
    • ✅ Completed my first TryHackMe room!
 
+
+* **📂 Constantly learning | Debugging | Exploring & Having fun along the Journey | Creating My own Story 🎥**
+
+
  ## 🤝 Connect With Me
 * **LinkedIn:** [www.linkedin.com/in/vidhushi-jayasuriya-4ba203441]
 * **Blog / Portfolio:** [Your Website URL]
@@ -36,6 +40,5 @@ My interest lies at the intersection of:
 
    
    
-📂 Constantly learning | Debugging | Exploring & Having fun along the Journey | Creating My own Story 🎥 
 
 
